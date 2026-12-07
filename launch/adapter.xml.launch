@@ -1,0 +1,15 @@
+<launch>
+    <node
+        pkg="adapter"
+        exec="joint_controller"
+        name="joint_controller"
+        output="screen"
+    />
+
+    <node
+        pkg="adapter"
+        exec="joint_state_publisher"
+        name="joint_state_publisher"
+        output="screen"
+    />
+</launch>

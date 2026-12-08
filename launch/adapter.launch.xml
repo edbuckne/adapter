@@ -19,4 +19,6 @@
         name="gripper_bridge_node"
         output="screen"
     />
+
+    <include file="$(find-pkg-share sdk)/launch/jetarm_sdk.launch.py" />
 </launch>

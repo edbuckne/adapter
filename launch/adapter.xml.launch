@@ -12,4 +12,11 @@
         name="joint_state_publisher"
         output="screen"
     />
+
+    <node
+        pkg="adapter"
+        exec="gripper_bridge_node"
+        name="gripper_bridge_node"
+        output="screen"
+    />
 </launch>

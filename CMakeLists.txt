@@ -22,6 +22,10 @@ add_executable(joint_controller
   src/joint_controller.cpp
 )
 
+add_executable(gripper_bridge_node 
+  src/gripper_bridge_node.cpp
+)
+
 target_compile_features(joint_controller PUBLIC cxx_std_17)
 
 ament_target_dependencies(joint_state_publisher
@@ -37,9 +41,16 @@ ament_target_dependencies(joint_controller
   std_srvs
 )
 
+ament_target_dependencies(gripper_bridge_node
+  rclcpp
+  trajectory_msgs
+  ros_robot_controller_msgs
+)
+
 install(TARGETS
   joint_state_publisher
   joint_controller
+  gripper_bridge_node
   DESTINATION lib/${PROJECT_NAME}
 )
 
